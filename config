@@ -1,6 +1,6 @@
 # ---------------------------------------
-# CYBRcava    cava theme (part of cybrland)
-# Project:    https://github.com/scherrer-txt/cybrland
+# cybr-cava   lucid theme for cava
+# Project:    https://github.com/cybrcore/cybr-cava
 # Author:     scherrer-txt   |   License:     GPL-3.0
 # Source:     ~/.config/cava/config
 # ---------------------------------------
@@ -28,4 +28,4 @@ gradient = 1
 
 gradient_color_1 = '#631F21' #re1
 gradient_color_2 = '#F24848' #re0
-gradient_color_3 = '#F23D18' #or0
+gradient_color_3 = '#F26118' #og0
