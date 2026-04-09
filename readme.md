@@ -6,7 +6,7 @@
 # Steps
 ## 0. Before you start
 - Make sure cava is installed: `sudo pacman -S cava`
-- See [Installation Guide](https://github.com/cybrcore/cybrland/blob/main/INSTALL.md) if you`re coming from [cybr-hyprland](https://github.com/cybrcore/cybrland) and haven't set up prerequisites yet
+- See [Installation Guide](https://github.com/cybrcore/cybrdots/blob/main/INSTALL.md) if you're coming from [cybr-hyprland](https://github.com/cybrcore/cybr-hyprland) and haven't set up prerequisites yet
 - [cava Github](https://github.com/karlstav/cava)
 
 ## 1. Create theme file
